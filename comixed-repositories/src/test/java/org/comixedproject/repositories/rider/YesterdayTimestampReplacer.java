@@ -25,11 +25,15 @@ import org.dbunit.dataset.ReplacementDataSet;
 
 public class YesterdayTimestampReplacer implements Replacer {
 
+  public static final String TIMESTAMP_FORMAT = "yyyy-MM-dd HH:mm:ss";
+
   @Override
   public void addReplacements(ReplacementDataSet dataSet) {
-    String yesterday =
-        LocalDateTime.now().minusDays(1).format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss"));
-
-    dataSet.addReplacementSubstring("[YESTERDAY_TIMESTAMP]", yesterday);
+    dataSet.addReplacementSubstring(
+        "[LAST_MONTH_TIMESTAMP]",
+        LocalDateTime.now().minusMonths(1).format(DateTimeFormatter.ofPattern(TIMESTAMP_FORMAT)));
+    dataSet.addReplacementSubstring(
+        "[YESTERDAY_TIMESTAMP]",
+        LocalDateTime.now().minusDays(1).format(DateTimeFormatter.ofPattern(TIMESTAMP_FORMAT)));
   }
 }

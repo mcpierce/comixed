@@ -21,9 +21,23 @@ package org.comixedproject.repositories;
 import com.github.database.rider.core.api.configuration.DBUnit;
 import com.github.database.rider.core.api.dataset.DataSet;
 import com.github.database.rider.junit5.api.DBRider;
+import java.time.LocalDateTime;
+import java.time.ZoneOffset;
+import java.time.format.DateTimeFormatter;
+import java.util.Date;
 import org.comixedproject.repositories.rider.YesterdayTimestampReplacer;
 
 @DBRider
 @DataSet("test-dataset.json")
 @DBUnit(replacers = YesterdayTimestampReplacer.class)
-public abstract class AbstractRepositoryTest {}
+public abstract class AbstractRepositoryTest {
+  protected Date doGetTargetDateAndTime(final String dateString) {
+    return this.doGetTargetDateAndTime(dateString, ZoneOffset.UTC);
+  }
+
+  protected Date doGetTargetDateAndTime(final String dateString, final ZoneOffset zoneOffset) {
+    return Date.from(
+        LocalDateTime.parse(dateString, DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss"))
+            .toInstant(zoneOffset));
+  }
+}

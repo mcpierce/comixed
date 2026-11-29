@@ -7,10 +7,33 @@
       "archive_type": "CBZ",
       "comic_state": "STABLE",
       "comic_type": "ISSUE",
-      "publisher": "The Publisher",
-      "series": "The Series",
-      "volume": "2026",
+      "cover_date": "2025-11-29 09:21:00",
+      "publisher": "The Unread Publisher",
+      "series": "The Unread Series",
+      "volume": "2025",
       "issue_number": "1",
+      "loading_file_contents": false,
+      "updating_metadata": false,
+      "batch_updating_metadata": false,
+      "batch_scraping": false,
+      "organizing": false,
+      "purging": false,
+      "editing_metadata": false,
+      "added_date": "2025-10-30 00:00:00",
+      "last_modified_date": "[DAY,NOW]"
+    },
+    {
+      "comic_id": 10001,
+      "filename": "/library/comic-2.cbz",
+      "missing": false,
+      "archive_type": "CBZ",
+      "comic_state": "STABLE",
+      "comic_type": "ISSUE",
+      "cover_date": "2026-11-29 19:44:00",
+      "publisher": "The Read Publisher",
+      "series": "The Read Series",
+      "volume": "2024",
+      "issue_number": "2",
       "loading_file_contents": false,
       "updating_metadata": false,
       "batch_updating_metadata": false,
@@ -20,6 +43,42 @@
       "editing_metadata": false,
       "added_date": "[YESTERDAY_TIMESTAMP]",
       "last_modified_date": "[DAY,NOW]"
+    },
+    {
+      "comic_id": 10002,
+      "filename": "/library/comic-3.cbz",
+      "missing": false,
+      "archive_type": "CBZ",
+      "comic_state": "STABLE",
+      "comic_type": "ISSUE",
+      "cover_date": "2024-11-30 08:30:00",
+      "publisher": "The Other Publisher",
+      "series": "The Other Series",
+      "volume": "2023",
+      "issue_number": "3",
+      "loading_file_contents": false,
+      "updating_metadata": false,
+      "batch_updating_metadata": false,
+      "batch_scraping": false,
+      "organizing": false,
+      "purging": false,
+      "editing_metadata": false,
+      "added_date": "[DAY,NOW]",
+      "last_modified_date": "[DAY,NOW]"
+    }
+  ],
+  "comic_tags_v4": [
+    {
+      "comic_tag_id": 11000,
+      "comic_id": 10001,
+      "tag_type": "STORY",
+      "tag_value": "Read Story"
+    },
+    {
+      "comic_tag_id": 11001,
+      "comic_id": 10000,
+      "tag_type": "STORY",
+      "tag_value": "Unread Story"
     }
   ],
   "comixed_roles_v4": [
@@ -50,7 +109,7 @@
   "read_comics_v4": [
     {
       "comixed_user_id": 1000,
-      "comic_id": 10000
+      "comic_id": 10002
     }
   ]
 }
